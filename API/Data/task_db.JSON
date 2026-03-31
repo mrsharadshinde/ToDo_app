@@ -1,0 +1,37 @@
+{
+    "4": {
+        "name": "Master React Hooks",
+        "description": "Read the official React documentation on useEffect and useMemo to understand component rendering cycles better.",
+        "id": 4
+    },
+    "5": {
+        "name": "Practice Fast API",
+        "description": "prepare for the interview",
+        "id": 5
+    },
+    "6": {
+        "name": "Practice DSA Problems",
+        "description": "Solve at least 5 Binary Tree and Graph problems on LeetCode to prepare for the TCS NQT assessment.",
+        "id": 6
+    },
+    "7": {
+        "name": "SchoolGhar Database Update",
+        "description": "Review and optimize the PostgreSQL schema for the student enrollment module in the LMS.",
+        "id": 7
+    },
+    "8": {
+        "name": "Streamlit UI Fixes",
+        "description": "Ensure the decimal inputs for height and weight are working correctly on the Insurance Predictor frontend.",
+        "id": 8
+    },
+    "9": {
+        "name": "Update Live Portfolio",
+        "description": "Upload the latest version of my resume PDF to the live PythonAnywhere portfolio site and test the download link.",
+        "id": 9
+    },
+    "10": {
+        "name": "Interview",
+        "description": "attend the interview",
+        "id": 10
+    }
+}
